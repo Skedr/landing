@@ -21,7 +21,7 @@ const { person, profileUrl } = await getPeopleProfile(userId);
       ? "p-6 text-lg font-semibold leading-7 tracking-tight text-gray-900 sm:p-12 sm:text-xl sm:leading-8"
       : "text-gray-900"}
   >
-    <p>
+    <p class="text-pretty">
       “<Fragment set:html={comment} />”
     </p>
   </blockquote>
